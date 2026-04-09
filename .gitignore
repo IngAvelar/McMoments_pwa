@@ -1,0 +1,13 @@
+#archivo env
+.env
+
+#node modules
+node_modules/
+
+#logs
+logs
+*.log
+
+#build
+dist/
+

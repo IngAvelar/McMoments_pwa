@@ -1,0 +1,19 @@
+{
+  "name": "McMoments",
+  "short_name": "McMoments",
+  "description": "Tu acceso personalizado para cuidadores",
+  "start_url": "/welcome/",
+  "scope": "/welcome/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "images/logo.jpeg",
+      "sizes": "any",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
